@@ -1,0 +1,15 @@
+# Build
+build/
+*.exe
+*.o
+*.obj
+
+# Runtime files
+game_state.json
+best_score.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
