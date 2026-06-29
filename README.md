@@ -1,18 +1,18 @@
-# 🐦 SkyDash
+#  SkyDash
 
 A 2D arcade game where you control a bird — escape from enemies, avoid obstacles, and collect food to score points. The game gets harder the longer you survive!
 
 Built with a **C++ game engine** for the backend and **Python (Pygame)** for the frontend.
 
-## 🎮 Gameplay
+##  Gameplay
 
 - Use **Arrow Keys** to move the bird in all four directions
-- Collect **fruits** 🍎 and **insects** 🦗 for points
+- Collect **fruits**  and **insects**  for points
 - Dodge **enemy birds** and **walls**
 - Difficulty increases over time — enemies spawn faster and move quicker
 - Your **best score** is saved automatically
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Component | Technology |
 |-----------|------------|
@@ -21,7 +21,7 @@ Built with a **C++ game engine** for the backend and **Python (Pygame)** for the
 | Data Format | JSON (jsoncpp) |
 | Build System | CMake |
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 SkyDash/
@@ -34,7 +34,7 @@ SkyDash/
 └── README.md
 ```
 
-## 🚀 How to Run
+##  How to Run
 
 ### Prerequisites
 
@@ -73,13 +73,9 @@ make build
 python3 bird_game.py
 ```
 
-## 🏗️ Architecture
+##  Architecture
 
 The project uses a **two-process architecture**:
 
 1. **C++ Engine** — Runs as a background process. Handles physics, collision detection, entity spawning, difficulty scaling, and writes the game state to a JSON file every frame.
 2. **Python Frontend** — Reads the JSON game state at 60 FPS and renders everything using Pygame. Sends keyboard inputs to the C++ engine via stdin.
-
-## 📜 License
-
-This project is open source and free to use.
